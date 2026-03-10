@@ -20,3 +20,7 @@ Task 4-8: Branch management and merging
 - Created bug-fix branch
 - Merged branches to main
 - Resolved conflicts if any
+
+Bug Fix: Fixed typo in documentation
+- Updated notes with correct information
+- Improved formatting and clarity
