@@ -1,0 +1,22 @@
+Git Version Control Lab Notes
+==============================
+
+Task 1: Initialize Git repository
+- Created project folder
+- Initialized Git with git init
+- Configured username and email
+
+Task 2: Create and track files
+- Created main.java and notes.txt
+- Added files to staging area
+- Committed changes
+
+Task 3: Remote repository setup
+- Connected to GitHub repository
+- Pushed changes to remote
+
+Task 4-8: Branch management and merging
+- Created feature-update branch
+- Created bug-fix branch
+- Merged branches to main
+- Resolved conflicts if any
